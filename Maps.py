@@ -4,9 +4,9 @@ import pandas as pd
 from openpyxl import load_workbook
 from openpyxl.styles import PatternFill
 from typing import Union, IO
-from utils.auth import check_login
+# from utils.auth import check_login
 
-check_login()
+# check_login()
 
 
 st.set_page_config(layout="wide",page_title="Map")
